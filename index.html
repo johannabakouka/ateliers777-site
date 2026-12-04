@@ -286,6 +286,21 @@ footer{padding:2.5rem 3rem;display:flex;align-items:center;justify-content:space
   .cleft,.cright{padding:3rem 1.5rem}
   .pj-bundle{flex-direction:column;gap:1rem}
 }
+
+/* NAV LOGOS + MOBILE MENU */
+.nav-links{align-items:center}
+.nav-logo-link{display:inline-flex;align-items:center;opacity:.9;transition:opacity .2s}
+.nav-logo-link:hover{opacity:1}
+.nl-img{height:30px;width:auto;display:block}
+.nl-sb{height:36px}
+@media(max-width:900px){
+  nav{height:auto!important;grid-template-columns:1fr!important;padding:.6rem 1rem 0!important;row-gap:.2rem}
+  .nav-logo img{height:52px!important}
+  .nav-links{display:flex!important;grid-column:1/-1;justify-content:flex-start;gap:1.3rem;overflow-x:auto;white-space:nowrap;padding:.5rem .2rem .8rem;margin:0;-webkit-overflow-scrolling:touch;scrollbar-width:none;font-size:13px}
+  .nav-links::-webkit-scrollbar{display:none}
+  .nav-links li{flex:0 0 auto}
+  .nl-img{height:24px}.nl-sb{height:30px}
+}
 </style>
 </head>
 <body>
@@ -301,9 +316,9 @@ footer{padding:2.5rem 3rem;display:flex;align-items:center;justify-content:space
     <li><a href="#services">Services</a></li>
     <li><a href="#projets">Projet</a></li>
     <li><a href="#formules">Formules</a></li>
-    <li><a href="#super8" style="white-space:nowrap">Super 8</a></li>
+    <li><a href="#super8" class="nav-logo-link" aria-label="Super 8 Memories"><img src="images/logo_super8_white.png" alt="Super 8 Memories" class="nl-img"></a></li>
     <li><a href="#contact">Contact</a></li>
-    <li><a href="https://snappinbuddy.com" target="_blank" rel="noopener" style="color:var(--jaune);white-space:nowrap">Snappin'Buddy ↗</a></li>
+    <li><a href="https://snappinbuddy.com" target="_blank" rel="noopener" class="nav-logo-link" aria-label="Snappin'Buddy"><img src="images/logo_snappin.png" alt="Snappin'Buddy" class="nl-img nl-sb"></a></li>
   </ul>
 </nav>
 
