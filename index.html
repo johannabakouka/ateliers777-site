@@ -300,6 +300,26 @@ footer{padding:2.5rem 3rem;display:flex;align-items:center;justify-content:space
   .nav-links::-webkit-scrollbar{display:none}
   .nav-links li{flex:0 0 auto}
   .nl-img{height:24px}.nl-sb{height:30px}
+  .nav-links{flex-wrap:wrap!important;justify-content:center!important;overflow:visible!important;white-space:normal!important;gap:.55rem 1.1rem!important;padding:.4rem .5rem .9rem!important;font-size:11px!important}
+}
+/* LIGHTBOX FIXES */
+.lb{background:#050505!important}
+.nlb{background:#050505!important}
+.lb-slide{box-sizing:border-box}
+body.lb-on nav{visibility:hidden}
+@media(max-width:900px){
+  .lb-slide{padding:4rem 1rem 1rem!important;justify-content:flex-start!important}
+  .lb-slide img{max-width:100%!important;max-height:58vh!important}
+  .lb-cap{position:static!important;flex-direction:column!important;align-items:flex-start!important;gap:.6rem!important;width:100%;margin-top:1.2rem}
+  .lb-fmt,.lb-cnt{text-align:left!important}
+  .lb-title{font-size:14px!important}
+  .lb-arr{top:auto!important;bottom:1.2rem!important;transform:none!important;width:44px!important;height:44px!important}
+  .lb-arr.p{left:auto!important;right:4.6rem!important}
+  .lb-arr.n{right:1rem!important}
+  .lb-close{top:1rem!important;right:1rem!important}
+  .nlb img{max-width:92vw!important;max-height:60vh!important}
+  .nlb .cap{bottom:5.5rem!important;padding:0 1.2rem!important}
+  .nlb .pv,.nlb .nx{bottom:1.2rem!important}
 }
 </style>
 </head>
@@ -743,5 +763,5 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLB();if(e.key==
 let rI=0;
 function reelSlide(d){const card=document.querySelector('.reel-card');if(!card)return;const w=card.offsetWidth+16;rI=Math.max(0,Math.min(rI+d,2));document.getElementById('reelsTrk').style.transform=`translateX(${-rI*w}px)`;}
 </script>
-</body>
+<script>(function(){var o=new MutationObserver(function(){var a=document.getElementById('lb'),b=document.getElementById('nlb');var on=(a&&a.classList.contains('open'))||(b&&b.classList.contains('on'));document.body.classList.toggle('lb-on',!!on)});['lb','nlb'].forEach(function(i){var e=document.getElementById(i);if(e)o.observe(e,{attributes:true,attributeFilter:['class']})})})();</script></body>
 </html>
