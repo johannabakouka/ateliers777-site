@@ -152,6 +152,17 @@ footer .home{color:var(--rouge);text-decoration:none}
 .rv.in{opacity:1;transform:none}
 
 
+
+/* faq */
+.faq{background:var(--papier)}
+.fq-list{max-width:860px;margin:0 auto}
+.fq{border-bottom:1px solid var(--trait)}
+.fq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 4px;font-size:23px;font-weight:500}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary::after{content:"+";color:var(--rouge);font-size:30px;font-weight:300;line-height:1;transition:transform .3s}
+.fq[open] summary::after{transform:rotate(45deg)}
+.fq p{padding:0 4px 24px;font-size:19px;color:var(--doux);max-width:760px}
+@media(max-width:640px){.fq summary{font-size:20px;padding:18px 2px}.fq p{font-size:17px}}
 /* agrandissement */
 .lace img,.pola-imgs img{cursor:zoom-in}
 .lb{position:fixed;inset:0;z-index:100;background:rgba(28,20,17,.94);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .35s}
@@ -191,6 +202,7 @@ footer .home{color:var(--rouge);text-decoration:none}
 }
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.scroll::after{animation:none}}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Combien de temps dure le film Super 8 ?", "acceptedAnswer": {"@type": "Answer", "text": "Une cartouche Super 8 représente environ 3 minutes de tournage. Avec la formule Signature, votre film monté dure 2 à 4 minutes ; avec la formule Cinéma (2 cartouches), 6 à 7 minutes, plus un teaser à partager. Des cartouches supplémentaires peuvent être ajoutées en option, y compris à la formule Essentiel."}}, {"@type": "Question", "name": "Le film Super 8 a-t-il du son ?", "acceptedAnswer": {"@type": "Answer", "text": "La caméra Super 8 ne capte pas le son : c'est ce qui donne ce rendu de film de famille, intime et intemporel. Votre film est monté en musique."}}, {"@type": "Question", "name": "Faites-vous des séances couple ou fiançailles ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, avec plaisir. Une séance couple avant le mariage est idéale pour faire connaissance, apprivoiser l'appareil et repartir avec de belles images pour votre save-the-date. En argentique, en Polaroïd ou en numérique, sur devis."}}, {"@type": "Question", "name": "Comment réserver notre date ?", "acceptedAnswer": {"@type": "Answer", "text": "Écrivez-moi via le formulaire de contact avec votre date et votre lieu. Nous échangeons sur votre projet, je vous envoie un devis personnalisé, et votre date est réservée à réception du devis signé et d'un acompte de 30 %. Le solde est réglé le jour du mariage."}}, {"@type": "Question", "name": "Quand faut-il réserver ?", "acceptedAnswer": {"@type": "Answer", "text": "Le plus tôt possible, surtout pour la haute saison, de mai à septembre : les dates sont attribuées dans l'ordre des réservations confirmées."}}, {"@type": "Question", "name": "Vous déplacez-vous en dehors de Paris ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, partout en France et en Europe. Les déplacements à Paris et en petite couronne sont inclus ; ailleurs, les frais de transport et, si besoin, d'hébergement sont indiqués dans le devis."}}, {"@type": "Question", "name": "Et s'il pleut, ou si la lumière est faible ?", "acceptedAnswer": {"@type": "Answer", "text": "La pellicule aime la lumière, mais un jour de pluie donne aussi de très belles images. Je m'adapte au lieu et à la météo, et je combine les supports : le numérique et l'argentique prennent le relais quand la lumière baisse."}}, {"@type": "Question", "name": "Quand recevrons-nous nos images ?", "acceptedAnswer": {"@type": "Answer", "text": "Photos numériques : 10 à 15 jours. Argentique : 3 à 4 semaines après l'envoi au laboratoire. Film Super 8 : 6 à 8 semaines. Une livraison express du numérique est possible en option."}}, {"@type": "Question", "name": "Récupère-t-on les Polaroïd et Instax ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui : les tirages originaux vous sont remis, à vous et à vos invités. Je les scanne aussi pour que vous gardiez une version numérique."}}, {"@type": "Question", "name": "Publierez-vous nos photos ?", "acceptedAnswer": {"@type": "Answer", "text": "Seulement avec votre accord. Vous pouvez refuser toute publication dès la signature du devis, ou plus tard, sur simple demande."}}]}</script>
 </head>
 <body>
 
@@ -202,6 +214,7 @@ footer .home{color:var(--rouge);text-decoration:none}
     <a href="#polaroid">Polaroïd</a>
     <a href="#reflex">Réflex</a>
     <a href="#formules">Formules</a>
+    <a href="#faq">FAQ</a>
   </nav>
   <a class="cta" href="contact.html">Réserver</a>
 </header>
@@ -390,6 +403,7 @@ footer .home{color:var(--rouge);text-decoration:none}
       <div class="opt"><span>Photos Instax supplémentaires</span><span>+1,50 € / photo</span></div>
       <div class="opt"><span>Photos Polaroïd supplémentaires</span><span>+3,50 € / photo</span></div>
       <div class="opt"><span>Livraison express, galerie numérique sous 2 semaines</span><span>+150 €</span></div>
+      <div class="opt"><span>Séance couple ou fiançailles</span><span>Sur devis</span></div>
       <div class="opt"><span>Déplacement hors Paris et petite couronne</span><span>Sur devis</span></div>
     </div>
 
@@ -398,6 +412,28 @@ footer .home{color:var(--rouge);text-decoration:none}
       <p>Chaque prise de vue Super 8 est réalisée avec intention, pour raconter votre histoire sans gaspiller la pellicule. Les Polaroïds et Instax subliment les moments clés et offrent des souvenirs tangibles à vos invités.</p>
       <p>Comptez 3 à 4 semaines pour vos photos argentiques, et 6 à 8 semaines pour votre film Super 8 à partir de l'envoi au laboratoire.</p>
       <p class="last">Certaines choses valent la patience.</p>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="orn"><span>✦</span></div>
+      <div class="caps sec-num">Vos questions</div>
+      <h2>Questions <em>fréquentes</em></h2>
+    </div>
+    <div class="fq-list">
+<details class="fq rv"><summary>Combien de temps dure le film Super 8 ?</summary><p>Une cartouche Super 8 représente environ 3 minutes de tournage. Avec la formule Signature, votre film monté dure 2 à 4 minutes ; avec la formule Cinéma (2 cartouches), 6 à 7 minutes, plus un teaser à partager. Des cartouches supplémentaires peuvent être ajoutées en option, y compris à la formule Essentiel.</p></details>
+<details class="fq rv"><summary>Le film Super 8 a-t-il du son ?</summary><p>La caméra Super 8 ne capte pas le son : c&#x27;est ce qui donne ce rendu de film de famille, intime et intemporel. Votre film est monté en musique.</p></details>
+<details class="fq rv"><summary>Faites-vous des séances couple ou fiançailles ?</summary><p>Oui, avec plaisir. Une séance couple avant le mariage est idéale pour faire connaissance, apprivoiser l&#x27;appareil et repartir avec de belles images pour votre save-the-date. En argentique, en Polaroïd ou en numérique, sur devis.</p></details>
+<details class="fq rv"><summary>Comment réserver notre date ?</summary><p>Écrivez-moi via le formulaire de contact avec votre date et votre lieu. Nous échangeons sur votre projet, je vous envoie un devis personnalisé, et votre date est réservée à réception du devis signé et d&#x27;un acompte de 30 %. Le solde est réglé le jour du mariage.</p></details>
+<details class="fq rv"><summary>Quand faut-il réserver ?</summary><p>Le plus tôt possible, surtout pour la haute saison, de mai à septembre : les dates sont attribuées dans l&#x27;ordre des réservations confirmées.</p></details>
+<details class="fq rv"><summary>Vous déplacez-vous en dehors de Paris ?</summary><p>Oui, partout en France et en Europe. Les déplacements à Paris et en petite couronne sont inclus ; ailleurs, les frais de transport et, si besoin, d&#x27;hébergement sont indiqués dans le devis.</p></details>
+<details class="fq rv"><summary>Et s&#x27;il pleut, ou si la lumière est faible ?</summary><p>La pellicule aime la lumière, mais un jour de pluie donne aussi de très belles images. Je m&#x27;adapte au lieu et à la météo, et je combine les supports : le numérique et l&#x27;argentique prennent le relais quand la lumière baisse.</p></details>
+<details class="fq rv"><summary>Quand recevrons-nous nos images ?</summary><p>Photos numériques : 10 à 15 jours. Argentique : 3 à 4 semaines après l&#x27;envoi au laboratoire. Film Super 8 : 6 à 8 semaines. Une livraison express du numérique est possible en option.</p></details>
+<details class="fq rv"><summary>Récupère-t-on les Polaroïd et Instax ?</summary><p>Oui : les tirages originaux vous sont remis, à vous et à vos invités. Je les scanne aussi pour que vous gardiez une version numérique.</p></details>
+<details class="fq rv"><summary>Publierez-vous nos photos ?</summary><p>Seulement avec votre accord. Vous pouvez refuser toute publication dès la signature du devis, ou plus tard, sur simple demande.</p></details>
     </div>
   </div>
 </section>
