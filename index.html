@@ -385,6 +385,30 @@ body.lb-on nav{visibility:hidden}
 }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Ateliers 777","url":"https://www.ateliers777.com/","logo":"https://www.ateliers777.com/images/icon-512.png","email":"contact@ateliers777.com","sameAs":["https://www.instagram.com/ateliers777","https://www.instagram.com/super8.memories","https://www.instagram.com/snappinbuddy"]}</script>
+<style id="mnav">
+.burger{display:none}
+@media(max-width:900px){
+nav{display:flex!important;justify-content:space-between!important;align-items:center!important;height:64px!important;padding:0 .9rem 0 1.1rem!important;row-gap:0!important}
+.nav-logo{justify-content:flex-start!important}
+.nav-logo img{height:46px!important}
+.burger{display:flex;flex-direction:column;justify-content:center;gap:6px;width:46px;height:46px;background:none;border:0;cursor:pointer;padding:10px;margin-right:-6px}
+.burger span{display:block;height:2px;width:26px;background:#fff;transition:transform .3s,opacity .2s}
+nav.open .burger span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+nav.open .burger span:nth-child(2){opacity:0}
+nav.open .burger span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+.nav-links{display:none!important}
+nav.open .nav-links{display:flex!important;position:absolute;top:64px;left:0;right:0;height:calc(100vh - 64px);height:calc(100dvh - 64px);flex-direction:column!important;flex-wrap:nowrap!important;align-items:flex-start!important;justify-content:flex-start!important;gap:1.5rem!important;padding:2.2rem 1.6rem 3rem!important;margin:0;background:#0A0A0A;overflow-y:auto;border-top:1px solid rgba(255,255,255,.12)}
+nav.open .nav-links a{font-size:16px!important;letter-spacing:.14em!important;color:#fff}
+nav.open .nav-links a.on:not(.nav-logo-link){color:var(--jaune);border-bottom:0}
+nav.open .nl-img{height:38px!important}nav.open .nl-sb{height:46px!important}
+nav.open .nav-links .lang{font-size:16px!important;gap:.8rem!important;margin-top:.6rem}
+nav.open .nav-links .lang a{font-size:16px!important}
+nav.open .nav-links .lang a.on{color:var(--jaune)}
+body.menu-on{overflow:hidden}
+.slbl,.hero-ey,.fp,.ctag,.stg,.czone,.ckey,.cform label,.fce,.svc-cat,.pjlbl,.note-lbl,.gcard-fmt,.reel-badge,.fm-num,.fm-note,.pjfreq,.fmt,.from,.ph-sub a,.ex-card .ex-k{font-size:11px!important}
+.ab-hero{padding-top:2.5rem!important}
+}
+</style>
 <link rel="alternate" hreflang="fr" href="https://www.ateliers777.com/"><link rel="alternate" hreflang="en" href="https://www.ateliers777.com/en/"><link rel="alternate" hreflang="x-default" href="https://www.ateliers777.com/">
 </head>
 <body>
@@ -405,6 +429,7 @@ body.lb-on nav{visibility:hidden}
     <li><a href="contact.html">Contact</a></li>
     <li class="lang"><a class="on" href="/">FR</a><span>|</span><a href="/en/">EN</a></li>
     </ul>
+<button class="burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
 </nav>
 
 <script>(function(){var m={"#portfolio":"portfolio.html","#galerie":"portfolio.html#galerie","#videos":"portfolio.html#videos","#services":"services.html","#projets":"services.html#projets","#formules":"services.html#formules","#options":"services.html#options","#super8":"super8.html","#contact":"contact.html"};var h=location.hash;if(m[h])location.replace(m[h]);})();</script>
@@ -513,5 +538,6 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLB();if(e.key==
 let rI=0;
 function reelSlide(d){const card=document.querySelector('.reel-card');if(!card)return;const w=card.offsetWidth+16;rI=Math.max(0,Math.min(rI+d,2));document.getElementById('reelsTrk').style.transform=`translateX(${-rI*w}px)`;}
 </script>
-<script>(function(){var o=new MutationObserver(function(){var a=document.getElementById('lb'),b=document.getElementById('nlb');var on=(a&&a.classList.contains('open'))||(b&&b.classList.contains('on'));document.body.classList.toggle('lb-on',!!on)});['lb','nlb'].forEach(function(i){var e=document.getElementById(i);if(e)o.observe(e,{attributes:true,attributeFilter:['class']})})})();</script></body>
+<script>(function(){var o=new MutationObserver(function(){var a=document.getElementById('lb'),b=document.getElementById('nlb');var on=(a&&a.classList.contains('open'))||(b&&b.classList.contains('on'));document.body.classList.toggle('lb-on',!!on)});['lb','nlb'].forEach(function(i){var e=document.getElementById(i);if(e)o.observe(e,{attributes:true,attributeFilter:['class']})})})();</script><script id="mnav-js">(function(){var n=document.querySelector('nav'),b=n&&n.querySelector('.burger');if(!b)return;function t(o){n.classList.toggle('open',o);document.body.classList.toggle('menu-on',o);b.setAttribute('aria-expanded',o)}b.addEventListener('click',function(){t(!n.classList.contains('open'))});n.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener('click',function(){t(false)})});document.addEventListener('keydown',function(e){if(e.key==='Escape')t(false)});window.addEventListener('resize',function(){if(innerWidth>900)t(false)})})();</script>
+</body>
 </html>
